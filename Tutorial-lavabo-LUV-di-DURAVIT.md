@@ -42,7 +42,6 @@ Iniziamo la modellazione della forma del lavabo selezionando tutti i lati del ci
 Scaliamo dunque i lati esterni della figura con _scale_ e _move_, avendo cura di selezionare i vertici sempre simmetricamente.
 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/4%20scalo%20cilindro%20fuori.PNG?raw=true)
-
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/5%20risultato%20scalo%20vertici.PNG?raw=true)
 
 ## 4. Modellazione parte interna.
@@ -69,8 +68,28 @@ Creiamo la base scalando la parte inferiore dell'esterno e poi estrudendola con 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/9%20scalo%20base.PNG?raw=true)
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/10%20estrudo%20base.PNG?raw=true)
 
-Per finire, modelliamo l'esterno con lo stesso metodo usato prima per l'interno.
+Per finire, modelliamo l'esterno con lo stesso metodo usato prima per l'interno, e poi chiudiamo la base con *cap*.
 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/11%20seguo%20curva%20fuori.PNG?raw=true)
 
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/12%20cap.PNG?raw=true)
 
+## 6. Tappo.
+
+Per realizzare il tappo del lavabo, cancelliamo il cilindro di partenza, selezioniamo i 16 lati, usiamo _scale_ + *shift* e _move_ + *shift* per ottenere un risultato come quello mostrato nelle foto:
+
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/14%20scale%20extrude%20scale%20ecc.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/15%20extrude%20scale%20cap.PNG?raw=true)
+
+Finiamo con *cap* per chiudere il buco.
+
+## 7. Tocchi finali.
+
+Inseriamo dei support loops come mostrato nelle figure.
+
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/16%20support%20loops.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/17%20support%20loops.PNG?raw=true)
+
+Per finire applichiamo il modificatore *turbosooth* con 2 iterazioni e _isoline display_.
+
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/18%20fineeeeee.PNG?raw=true)
