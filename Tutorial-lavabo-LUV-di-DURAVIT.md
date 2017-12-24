@@ -85,6 +85,6 @@ Inseriamo dei support loops come mostrato nelle figure.
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/16%20support%20loops.PNG?raw=true)
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/17%20support%20loops.PNG?raw=true)
 
-Per finire applichiamo il modificatore *turbosooth* con 2 iterazioni e _isoline display_.
+Per finire applichiamo il modificatore *turbosmooth* con 2 iterazioni e _isoline display_.
 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/18%20fineeeeee.PNG?raw=true)
