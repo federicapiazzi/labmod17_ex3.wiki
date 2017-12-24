@@ -15,7 +15,7 @@ Assicuriamoci di averle disposte in modo da poter avere il solido centrato all'o
 
 L'oggetto che realizzeremo è il lavabo LUV di DURAVIT.
 
-![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/Lavabo%20finito.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/Lavabo%20finito%20topologia.PNG?raw=true)
 
 ## 2. Cilindro di partenza.
 
@@ -89,4 +89,5 @@ Inseriamo dei support loops come mostrato nelle figure.
 
 Per finire applichiamo il modificatore *turbosmooth* con 2 iterazioni e _isoline display_.
 
-![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/18%20fineeeeee.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/20%20fine%20topologia%20giusta.PNG?raw=true)
+
