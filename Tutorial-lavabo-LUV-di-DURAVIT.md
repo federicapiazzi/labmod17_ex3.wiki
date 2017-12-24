@@ -76,7 +76,9 @@ Per realizzare il tappo del lavabo, cancelliamo il cilindro di partenza, selezio
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/14%20scale%20extrude%20scale%20ecc.PNG?raw=true)
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/15%20extrude%20scale%20cap.PNG?raw=true)
 
-Finiamo con *cap* per chiudere il buco.
+Finiamo con _scale_ + *shift* creando una bombatura, visto che il tappo non è piatto, e per migliorare la topologia al centro ed ottenere dei _quads_, usiamo _cut_ per unire i vertici come mostrato qui sotto:
+
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/19%20tappo.PNG?raw=true)
 
 ## 7. Tocchi finali.
 
