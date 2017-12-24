@@ -64,10 +64,13 @@ Creiamo la base scalando la parte inferiore dell'esterno e poi estrudendola con 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/9%20scalo%20base.PNG?raw=true)
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/10%20estrudo%20base.PNG?raw=true)
 
-Per finire, modelliamo l'esterno con lo stesso metodo usato prima per l'interno, e poi chiudiamo la base con *cap*.
+Per finire, modelliamo l'esterno con lo stesso metodo usato prima per l'interno.
 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/11%20seguo%20curva%20fuori.PNG?raw=true)
-![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/12%20cap.PNG?raw=true)
+
+Chiudiamo la base con *cap* e poi con *cut* uniamo i vertici in questo modo, per ottenere una topologia corretta.
+
+![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/Bottom.PNG?raw=true)
 
 ## 6. Tappo.
 
