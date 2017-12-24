@@ -2,14 +2,10 @@
 
 * **T**: vista top
 * **F**: vista front
-* **L**: vista left
 * **W**: move
 * **R**: scale
-* **X**: cerca comando
 * _swift loop_ a cui ho assegnato la mia hot key **Shift+S**
-* _edit poly_ modifier
 * _turbosmooth_ modifier
-* _extrude_
 
 ## 1. Preparazione dell'area di lavoro.
 
