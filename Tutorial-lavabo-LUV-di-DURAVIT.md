@@ -67,7 +67,6 @@ Creiamo la base scalando la parte inferiore dell'esterno e poi estrudendola con 
 Per finire, modelliamo l'esterno con lo stesso metodo usato prima per l'interno, e poi chiudiamo la base con *cap*.
 
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/11%20seguo%20curva%20fuori.PNG?raw=true)
-
 ![](https://github.com/federicapiazzi/labmod17_ex3/blob/master/img/tutorial/12%20cap.PNG?raw=true)
 
 ## 6. Tappo.
